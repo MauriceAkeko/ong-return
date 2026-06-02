@@ -48,7 +48,7 @@ export default function Home() {
 ];
 
 const dataProjets = [
-  " CHEZ L'ONG RETURN :",
+  " CHEZ RETURN HOME :",
   "Identifier les besoins des populations",
   "Proposer des projets communautaires ",
   "Renforcement de capacités",
@@ -83,7 +83,7 @@ const dataProjets = [
       <main className={styles.main}>
        <section className={styles.container}>
         <h1 className={styles.first_title}>
-          ONG Return
+          Return Home
         </h1>
         <p className={styles.first_text}>
           Agir concrètement pour le développement
