@@ -1,0 +1,195 @@
+.page{
+    min-height:100vh;
+    background:#2f241d;
+    color:#f5f1ea;
+    padding:60px 8%;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#c79b63;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    line-height:1.8;
+    color:#d8cbbd;
+}
+
+/* SECTION */
+
+.section{
+    margin-bottom:70px;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:40px;
+    align-items:center;
+}
+
+.text h2{
+    color:#c79b63;
+    margin-bottom:20px;
+}
+
+.text p{
+    line-height:1.8;
+    margin-bottom:15px;
+    color:#e6d8ca;
+}
+
+.image{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+/* STATS */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    margin-bottom:80px;
+}
+
+.statCard{
+    background:#3a2d24;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.statCard h2{
+    font-size:2.5rem;
+    color:#c79b63;
+    margin-bottom:10px;
+}
+
+.statCard p{
+    color:#d8cbbd;
+}
+
+/* VALUES */
+
+.values{
+    margin-bottom:80px;
+}
+
+.values h2{
+    text-align:center;
+    color:#c79b63;
+    margin-bottom:40px;
+}
+
+.valuesGrid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.valueCard{
+    background:#3a2d24;
+    padding:30px;
+    border-radius:18px;
+}
+
+.valueCard h3{
+    color:#c79b63;
+    margin-bottom:15px;
+}
+
+.valueCard p{
+    line-height:1.7;
+    color:#d8cbbd;
+}
+
+/* MODEL */
+
+.model h2{
+    text-align:center;
+    color:#c79b63;
+    margin-bottom:40px;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.step{
+    background:#264d3c;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.step span{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#c79b63;
+    color:#2f241d;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin:auto;
+    margin-bottom:20px;
+
+    font-weight:700;
+}
+
+.step p{
+    color:#f5f1ea;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:900px){
+
+    .page{
+        padding:50px 5%;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .image{
+        height:320px;
+    }
+}
+
+@media screen and (max-width:600px){
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .hero p{
+        font-size:0.95rem;
+    }
+
+    .content{
+        gap:25px;
+    }
+
+    .image{
+        height:250px;
+    }
+}

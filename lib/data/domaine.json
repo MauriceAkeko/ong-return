@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "social",
+    "category": "Social",
+    "services": [
+      "Distribution de vivres",
+      "Tournoi de football pour la cohésion sociale",
+      "Sensibilisation à l’auto-emploi",
+      "Mobilisation communautaire",
+      "Appui au développement local"
+    ]
+  },
+
+  {
+    "slug": "education",
+    "category": "Éducation",
+    "services": [
+      "Construction d’une école primaire",
+      "Construction de bâtiments scolaires",
+      "Construction d’un magasin de stockage",
+      "Construction d’un bureau directeur",
+      "Distribution de kits scolaires",
+      "Formation au montage de projets"
+    ]
+  },
+
+  {
+    "slug": "developpement-economique",
+    "category": "Développement économique",
+    "services": [
+      "Accompagnement des projets",
+      "Création de fonds communautaires",
+      "Recherche de financements et partenariats",
+      "Organisation d’une foire économique locale",
+      "Foire des investissements locaux",
+      "Accompagnement des investisseurs",
+      "Facilitation du métayage agricole"
+    ]
+  },
+
+  {
+    "slug": "environnement",
+    "category": "environnement",
+    "services": [
+      "Conférences sur l’agriculture bio",
+      "Conférences sur l’autosuffisance alimentaire",
+      "Sécurisation foncière rurale"
+    ]
+  },
+
+  {
+    "slug": "culture-jeunesse",
+    "category": "Culture et jeunesse",
+    "services": [
+      "Promotion du patrimoine culturel local",
+      "Activités sportives pour les jeunes",
+      "Mobilisation des associations de jeunes filles"
+    ]
+  }
+]

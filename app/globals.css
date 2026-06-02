@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* BACKGROUNDS */
+  --bg: #FFF8E7;
+  --bg-alt: #F3E2C7;
+
+  /* TEXTES */
+  --text: #2B1E16;
+  --text-light: #6B4F3A;
+  --foreground: #2B1E16;
+
+  /* COULEURS PRINCIPALES */
+  --primary: #3E6B3A;
+  --accent: #C96A2B;
+  --secondary: #A85422;
+
+  /* UI */
+  --card: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --transition: 0.3s ease;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--foreground);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* TITRES */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+/* PARAGRAPHES */
+p {
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+/* LIENS */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+/* IMAGES */
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* BOUTONS */
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BUTTON PRINCIPAL */
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* SECTION */
+section {
+  padding: 100px 0;
+}
+
+/* CARDS */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* BOUTON SECONDAIRE */
+.primary_btn {
+  background: var(--primary);
+  color: white;
+  padding: 14px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.primary_btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* TITRE SECTION */
+.section_title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section_title h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin-bottom: 15px;
+}
+
+.section_title p {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .section_title h2 {
+    font-size: 2.2rem;
+  }
+}
